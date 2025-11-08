@@ -1,0 +1,1 @@
+# FINALS_DailyJournal_Vicente_BSIT31A3
